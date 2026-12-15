@@ -1,0 +1,1 @@
+"""SolRAG: differentiable hierarchical retrieval."""
